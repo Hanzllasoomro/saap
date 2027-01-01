@@ -1,0 +1,87 @@
+[
+  {
+    "name": "Software development",
+    "route": "/",
+    "terms": "custom software for growing teamswebsites apps and dashboards hanzlla soomro explore projects what from sketch working product fast development see the main flow early with next prototype website optimization reduce page weight keep most important content quick load responsive design give every screen layout that works touch mouse keyboard data analysis changed why track activity over time compare channels find numbers behind each trend view services web you can update reusable components navigation layouts contact details consistent your site grows simple updates about studio featured articles faq answers build accessible adapts mobile turn frequent task into android flutter interface test bring reports together team spot changes glance meet work engineer react prototypes notes how approach project desk useful dashboard one question first decision reader needs make before choosing chart analytics forms small phone hide very button visitor reach preview fastest way missing try real signing off testing packages sample pricing basic plan landing links seo email support get quote standard five pages premium ten priority journal latest dec around start someone will ask when they open report form sending message hand practical checklist launch check images titles address visitors use news request opens app send"
+  },
+  {
+    "name": "Product design",
+    "route": "/index-2/",
+    "terms": "product design from rough sketch first release explore your browser check the flow phone and refine details before launch about studio services make every screen easier use map user journey build consistent interface test real devices fewer steps for everyday tasks start with frequent task remove anything that gets way clear labels words people already know simple controls keep common actions within reach data analysis sense numbers combine comparison detail behind each result see can help turn report into dashboard view development integration web fast accessible website layout adapts content mobile apps android flutter navigation layouts working prototype dashboards bring reports together team spot changes glance project faq how send short brief preferred date any links sketches through contact page you existing yes share files list interactions matter adapt phones tablets what affects quote number screens sources integrations review rounds all affect estimate agree scope notes approach hanzlla soomro analytics useful answers one question decision reader needs choosing chart forms small keyboard hide very button visitor testing preview fastest find missing try signing off delivery maintain when someone else following readme journal recent articles dec around read article form work get news email request updates opens app"
+  },
+  {
+    "name": "SaaS development",
+    "route": "/index-3/",
+    "terms": "software development build your first saas product turn idea into working web app start with one core task then add the integrations team needs about studio discovery person using and they need finish prototyping try main flow phone before committing full delivery review preview test details publish domain planning decide what short session can identify features that belong release research compare tools users already rely priorities separate essential tasks from future ideas connect screens real data give every screen clear loading state useful error message easy way again representative learn more services design explore example roadmap track progress launch sample milestones for application feature have mind project portfolio selected projects ecotrackify carbon tracking quickai quizzer learning markshadows ongoing support pricing monthly annually basic plan site maintenance dependency content edits report email get quote standard twice reports priority premium weekly scheduled calls notes how approach dashboard answers question sketch decision reader make choosing chart hanzlla soomro analytics forms small keyboard hide very button visitor reach mobile"
+  },
+  {
+    "name": "About Saap",
+    "route": "/about/",
+    "terms": "about saap home software hanzlla soomro mission make the tools people use every day simpler navigate approach test ideas with working and refine them feedback discovery start person using product task they need finish prototyping try main flow phone before committing full build delivery review preview details publish your domain have project mind share you want easier who get touch studio meet explore work engineer web development react next mobile apps flutter android interface design layouts prototypes faq together how send short brief preferred launch date any links sketches through contact page can existing yes files list interactions that matter adapt layout for phones tablets what affects quote number screens data sources integrations rounds all affect estimate agree scope first"
+  },
+  {
+    "name": "The studio",
+    "route": "/team/",
+    "terms": "the studio home meet hanzlla and explore work soomro software engineer web development react next mobile apps flutter android interface design layouts prototypes backend services apis databases data analysis reports charts quality checks browsers devices deployment hosting updates"
+  },
+  {
+    "name": "Hanzlla Soomro",
+    "route": "/team-details/",
+    "terms": "hanzlla soomro home software engineer build websites mobile apps and tools for working with data projects range from carbon footprint tracker java arcade game explore the code github contact discuss your idea phone email soomrohanzlla gmail com social profiles project skills example development roadmap these bars illustrate how progress can tracked during web backend services interface design browser testing get touch open draft opens app send"
+  },
+  {
+    "name": "Services",
+    "route": "/services/",
+    "terms": "services home software for your workflow web development build fast accessible website with layout that adapts content mobile apps turn frequent task into simple flow android flutter interface design test navigation and screen layouts working prototype data dashboards bring reports together team can spot changes glance backend connect databases external through apis automation replace repetitive spreadsheet work scripts you run again delivery plan the next release handover get source files clear setup instructions ongoing support discuss updates maintenance project evolves studio notes how approach useful dashboard answers one question first sketch decision reader needs make before choosing chart hanzlla soomro analytics forms small phone keyboard hide very button visitor reach"
+  },
+  {
+    "name": "Development process",
+    "route": "/service-details/",
+    "terms": "development process home from brief working application tell what people need accomplish where their information comes and slows them down today can map the essential screens agree small first release includes review interactive prototype connect data check main tasks different devices before launch test links forms document steps for future updates web build fast accessible website with layout that adapts your content mobile apps turn frequent task into simple flow android flutter interface design navigation screen layouts dashboards bring reports together team spot changes glance how start project send short preferred date any sketches through contact page you use existing yes share files list interactions matter adapt phones tablets affects quote number sources integrations rounds all affect estimate scope more services backend get touch open email draft opens app"
+  },
+  {
+    "name": "Pricing",
+    "route": "/pricing/",
+    "terms": "pricing home website packages sample basic plan responsive design one landing page contact links seo email support get quote standard five pages and analytics content updates premium ten dashboard priority ongoing monthly annually site maintenance dependency review edits report twice reports weekly scheduled calls"
+  },
+  {
+    "name": "FAQ",
+    "route": "/faq/",
+    "terms": "faq home how start project send short brief your preferred launch date and any links sketches through the contact page can you use existing design yes share files list interactions that matter adapt layout for phones tablets what affects quote number screens data sources integrations review rounds all affect estimate agree scope first preview work lets check main flow own devices before build mobile apps with android flutter mapping release needs update site address issues performance forms happens handover receive setup steps walkthrough publish updates remotely email calls shared previews let changes across time zones ask another question open draft opens app"
+  },
+  {
+    "name": "Contact",
+    "route": "/contact/",
+    "terms": "contact home tell about your project email hanzlla soomro call discuss idea timeline and budget phone soomrohanzlla gmail com location pakistan available remotely get touch open draft opens app send"
+  },
+  {
+    "name": "Portfolio",
+    "route": "/portfolio/",
+    "terms": "portfolio home selected projects ecotrackify carbon tracking quickai tools quizzer learning markshadows semestertools education brick breaker java game view github"
+  },
+  {
+    "name": "EcoTrackify",
+    "route": "/portfolio-details/",
+    "terms": "ecotrackify home project for exploring how everyday choices contribute carbon footprint brings activities such travel and electricity use into one view clear breakdown makes easier compare categories decide where start explore the source github implementation transportation consider journeys distance mode relate energy consumption habits visual reports contribution different personal tracking review entries look patterns over time details category more projects quickai tools quizzer learning markshadows portfolio semestertools education"
+  },
+  {
+    "name": "Studio journal",
+    "route": "/blog-standard/",
+    "terms": "studio journal home dec design dashboard around one decision start with the question someone will ask when they open report read article notes make contact form work mobile try sending message hand and screen keyboard practical checklist for launch check links images page titles from address visitors use search topics analytics deployment product web development articles tags charts forms hosting saas testing"
+  },
+  {
+    "name": "Design a dashboard around one decision",
+    "route": "/blog-details/",
+    "terms": "studio journal home article dec notes design dashboard around one decision start with the question someone will ask when they open report store owner checking orders each morning needs know what attention lifetime revenue total can wait put overdue first followed oldest shipment and link queue colleague use screen without help identify next order review has done its job choose useful comparison compare this week same days last label both periods show underlying counts change from two four looks very different all chart says growth related topics testing discussion before you beginstep reply write down who need during buildstep try main task keyboard narrow launchstep share preview fresh reader would email comment draft opens your app send search analytics mobile deployment product web development articles make contact form work practical checklist for launch tags charts forms hosting saas"
+  },
+  {
+    "name": "Make a contact form work on mobile",
+    "route": "/mobile-forms/",
+    "terms": "studio journal home article dec notes make contact form work mobile try sending message with one hand and the screen keyboard open use visible label for every field choose email address let browser suggest saved name ask only information needed respond site opens mail app say before visitor presses button they still need send draft test difficult cases long empty give person way correct each without retyping others keep direct link near related topics design testing discussion you beginstep reply write down who will this what first during buildstep main task narrow launchstep share preview fresh reader would next comment your search analytics deployment product web development articles dashboard around decision practical checklist launch tags charts forms hosting saas"
+  },
+  {
+    "name": "A practical checklist for launch",
+    "route": "/launch-checklist/",
+    "terms": "studio journal home article dec notes practical checklist for launch check the links images and page titles from address visitors will use open inner fresh tab reload follow logo back try same steps phone this catches broken paths navigation that depends previous visit save last working release later update breaks critical you have known version restore handover clean copy code test installation keep build command hosting settings together project readme related topics design testing discussion before beginstep reply write down who screen what they need first during buildstep main task with keyboard narrow launchstep share preview reader ask would next email comment draft opens your app send search analytics mobile deployment product web development articles dashboard around one decision make contact form work tags charts forms saas"
+  }
+]

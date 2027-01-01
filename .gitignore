@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.work/
+.swarm/
+*.db*
+.env*
+*.log
+*.tsbuildinfo
+next-env.d.ts
+# Original HTML package stays available locally
+/*.html
+/assets/
+
